@@ -1011,6 +1011,7 @@ ggPenguin <- ggplot(dfPenguin) +
     grid_panel(title, aes(x, y)) +
     scale_fill_continuous_diverging(palette="Blue-Red", limits=c(-1, 1), 
                                     rev=TRUE,
+                                    guide=guide_colourbar(display="rectangles"),
                                     name="correlation") +
     coord_cartesian(clip="off") +
     ggtitle("Palmer Penguins") +
