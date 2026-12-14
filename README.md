@@ -1,7 +1,7 @@
 > [!NOTE]
 > This paper is under review on the experimental track of the Journal of Visualization and Interaction.
 > 
-> Authors: @pmur002
+> Authors: Paul Murrell (@pmur002)
 > 
 > OC: Chat Wacharamanotham (@chatchavan)
 >
