@@ -9,9 +9,9 @@
 > 
 > R1: Md Dilshadur Rahman (@dilshadurrahman58)
 > 
-> R2: TBD
+> R2: Cynthia Huang (@cynthiahqy)
 > 
-> R3: TBD
+> R3: Jason Dykes (@jsndyks)
 
 ## Demythologizing the Legend
 
